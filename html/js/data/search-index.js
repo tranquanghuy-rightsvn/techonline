@@ -22650,6 +22650,13 @@ const SEARCH_INDEX = [
 },
 {
 "type": "post",
+"name": "Vì sao nên nâng cấp camera Analog sang IP?",
+"href": "/vi-sao-nen-nang-cap-camera-analog-sang-ip/",
+"image": "assets/img/posts/vi-sao-nen-nang-cap-camera-analog-sang-ip/cover.jpg",
+"date": "2026-11-30"
+},
+{
+"type": "post",
 "name": "Tối Ưu Hóa Vận Hành Nhà Hàng: Vai Trò Cốt Lõi Của Hệ Thống Quản Lý Thời Gian Nhân Sự",
 "href": "/toi-uu-hoa-van-hanh-nha-hang-vai-tro-cot-loi-cua-he-thong-quan-ly-thoi-gian-nhan-su/",
 "image": "assets/img/posts/toi-uu-hoa-van-hanh-nha-hang-vai-tro-cot-loi-cua-he-thong-quan-ly-thoi-gian-nhan-su/cover.jpg",
