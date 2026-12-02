@@ -1,0 +1,111 @@
+{
+  "slug": "may-bo-dam-glance-gc-56",
+  "name": "Máy bộ đàm Glance GC-56",
+  "categories": [
+    "bo-dam-glance"
+  ],
+  "brand": "Glance",
+  "sku": "GC-56",
+  "warranty": "12 tháng",
+  "stock": "Còn hàng",
+  "price": null,
+  "old_price": null,
+  "vat": false,
+  "images": [
+    "/assets/img/products/may-bo-dam-glance-gc-56/g01.jpg"
+  ],
+  "summary": [
+    "Số kênh: 128",
+    "Điện áp hoạt động: 7.2V DC ±15%",
+    "Trở kháng anten: 50Ω",
+    "Độ rộng kênh: 12.5kHz/25kHz",
+    "Nhiệt độ hoạt động: -30 ℃ - +60 ℃"
+  ],
+  "offers": [],
+  "specs": [
+    [
+      "Mã sản phẩm",
+      "GC-56"
+    ],
+    [
+      "Thương hiệu",
+      "Glance"
+    ],
+    [
+      "Số kênh",
+      "128"
+    ],
+    [
+      "Điện áp hoạt động",
+      "7.2V DC ±15%"
+    ],
+    [
+      "Trở kháng anten",
+      "50Ω"
+    ],
+    [
+      "Độ rộng kênh",
+      "12.5kHz/25kHz"
+    ],
+    [
+      "Nhiệt độ hoạt động",
+      "-30 ℃ - +60 ℃"
+    ],
+    [
+      "Độ ổn định tần số",
+      "±2.5 ppm"
+    ],
+    [
+      "Kích thước (không anten)",
+      "104(W)mmx62(L)mmx36mm(D)"
+    ],
+    [
+      "Trọng lượng (gồm pin)",
+      "250g"
+    ],
+    [
+      "Pin",
+      "1500 mAh(Li-ion)"
+    ],
+    [
+      "Công suất phát",
+      "5W/4W"
+    ],
+    [
+      "Kiểu điều chế",
+      "F3E"
+    ],
+    [
+      "Modulation Distortion",
+      "< 5%(300-3000Hz)"
+    ],
+    [
+      "Max Freq Deviation",
+      "< 5kHz(1000Hz When 100%)"
+    ],
+    [
+      "FM Noise",
+      "<=-45dB"
+    ],
+    [
+      "Sensitivity(12Db SINAD)",
+      "0.16μV"
+    ],
+    [
+      "Selectivity",
+      "55dB"
+    ]
+  ],
+  "description_html": "<p>Máy bộ đàm Glance GC-56 tại An Ninh Thái Nguyên. Liên hệ để được báo giá và tư vấn mẫu phù hợp.</p>",
+  "attrs": [
+    "Glance"
+  ],
+  "badge": "",
+  "featured": 0,
+  "seo_description": "Máy bộ đàm Glance GC-56 tại An Ninh Thái Nguyên. Liên hệ để được báo giá và tư vấn mẫu phù hợp.",
+  "keywords": "",
+  "focus_keyword": "",
+  "breadcrumb": null,
+  "created_at": "2026-12-02T10:30:00Z",
+  "updated_at": "2026-12-02T10:30:00Z"
+}

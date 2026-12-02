@@ -709,5 +709,86 @@
     "image": "",
     "description": "",
     "order": 35
+  },
+  {
+    "slug": "may-cham-cong",
+    "name": "Máy chấm công",
+    "parent": "cham-cong-kiem-soat-cua",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 4
+  },
+  {
+    "slug": "bo-dam",
+    "name": "Bộ đàm",
+    "parent": "",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 14
+  },
+  {
+    "slug": "bo-dam-baofeng",
+    "name": "Bộ đàm Baofeng",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 1
+  },
+  {
+    "slug": "bo-dam-visen",
+    "name": "Bộ đàm Visen",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 2
+  },
+  {
+    "slug": "bo-dam-oricom",
+    "name": "Bộ đàm Oricom",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 3
+  },
+  {
+    "slug": "bo-dam-glance",
+    "name": "Bộ đàm Glance",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 4
+  },
+  {
+    "slug": "bo-dam-sunway",
+    "name": "Bộ đàm Sunway",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 6
+  },
+  {
+    "slug": "bo-dam-motorola",
+    "name": "Bộ đàm Motorola",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 7
+  },
+  {
+    "slug": "bo-dam-khac",
+    "name": "Bộ đàm khác",
+    "parent": "bo-dam",
+    "layout": "subcategory",
+    "image": "",
+    "description": "",
+    "order": 8
   }
 ]

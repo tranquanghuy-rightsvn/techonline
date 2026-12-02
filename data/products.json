@@ -52375,5 +52375,1481 @@
     "stock": "Còn hàng",
     "featured": 0,
     "updated_at": "2026-11-15T00:00:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-ronald-jack-rj3310-rj3315-wifi",
+    "name": "Máy chấm công vân tay và thẻ Ronald Jack RJ3310/RJ3315 Wifi",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-ronald-jack-rj3310-rj3315-wifi/g01.jpg",
+    "price": 2450000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-va-kiem-soat-cua-khuon-mat-van-tay-the-ssf1533",
+    "name": "Máy chấm công và kiểm soát cửa khuôn mặt, vân tay, thẻ SSF1533",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "ZKTeco",
+    "image": "/assets/img/products/may-cham-cong-va-kiem-soat-cua-khuon-mat-van-tay-the-ssf1533/g01.jpg",
+    "price": 4860000,
+    "old_price": null,
+    "attrs": [
+      "ZKTeco"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-ronald-jack-s30",
+    "name": "Máy chấm công Ronald Jack S30",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-ronald-jack-s30/g01.jpg",
+    "price": 3650000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-khuon-mat-van-tay-the-tu-ronald-jack-mb900",
+    "name": "Máy chấm công khuôn mặt, vân tay, thẻ từ Ronald Jack MB900",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-khuon-mat-van-tay-the-tu-ronald-jack-mb900/g01.jpg",
+    "price": 3650000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-khuon-mat-ronald-jack-mb800-vl",
+    "name": "Máy chấm công khuôn mặt Ronald Jack MB800-VL",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-khuon-mat-ronald-jack-mb800-vl/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "thiet-bi-kiem-soat-ra-vao-bang-khuon-mat-zkteco-speedface",
+    "name": "Thiết bị kiểm soát ra vào bằng khuôn mặt ZKTeco SpeedFace",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "ZKTeco",
+    "image": "/assets/img/products/thiet-bi-kiem-soat-ra-vao-bang-khuon-mat-zkteco-speedface/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "ZKTeco"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-zkteco-ua400",
+    "name": "Máy chấm công vân tay và thẻ ZKTeco UA400",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "ZKTeco",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-zkteco-ua400/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "ZKTeco"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-zkteco-ua300",
+    "name": "Máy chấm công vân tay và thẻ ZKTeco UA300",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "ZKTeco",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-zkteco-ua300/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "ZKTeco"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-zkteco-wl10-lay-du-lieu-qua-wifi",
+    "name": "Máy chấm công vân tay ZKTeco WL10 - Lấy dữ liệu qua Wifi",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "ZKTeco",
+    "image": "/assets/img/products/may-cham-cong-van-tay-zkteco-wl10-lay-du-lieu-qua-wifi/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "ZKTeco"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-tu-ronald-jack-4000tid-c",
+    "name": "Máy chấm công vân tay và thẻ từ Ronald Jack 4000TID-C",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-4000tid-c/g01.jpg",
+    "price": 3250000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-ronald-jack-x628c-id",
+    "name": "Máy chấm công vân tay và thẻ Ronald Jack X628C-ID",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-ronald-jack-x628c-id/g01.jpg",
+    "price": 2650000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-va-kiem-soat-cua-ra-vao-ronald-jack-sf200",
+    "name": "Máy chấm công và kiểm soát cửa ra vào Ronald Jack SF200",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-va-kiem-soat-cua-ra-vao-ronald-jack-sf200/g01.jpg",
+    "price": 2550000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-tu-ronald-jack-rj1200-co-pin-luu-dien-den-8h",
+    "name": "Máy chấm công vân tay và thẻ từ Ronald Jack RJ1200 – Có pin lưu điện đến 8H",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj1200-co-pin-luu-dien-den-8h/g01.jpg",
+    "price": 3350000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-van-tay-va-the-tu-ronald-jack-rj2400",
+    "name": "Máy chấm công vân tay và thẻ từ Ronald Jack RJ2400",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj2400/g01.jpg",
+    "price": 2200000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-cham-cong-khuon-mat-ronald-jack-mb500",
+    "name": "Máy chấm công khuôn mặt Ronald Jack MB500",
+    "categories": [
+      "may-cham-cong"
+    ],
+    "brand": "Ronald Jack",
+    "image": "/assets/img/products/may-cham-cong-khuon-mat-ronald-jack-mb500/g01.jpg",
+    "price": 5200000,
+    "old_price": null,
+    "attrs": [
+      "Ronald Jack"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-baofeng-bf-v3",
+    "name": "Máy bộ đàm Baofeng BF-V3",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-baofeng-bf-v3/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-baofeng-bf-528u",
+    "name": "Máy bộ đàm Baofeng BF-528U",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-baofeng-bf-528u/g01.jpg",
+    "price": 650000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-baofeng-bf-666s",
+    "name": "Máy bộ đàm Baofeng BF-666S",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-baofeng-bf-666s/g01.jpg",
+    "price": 350000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-baofeng-bf-s88",
+    "name": "Máy bộ đàm Baofeng BF-S88",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-baofeng-bf-s88/g01.jpg",
+    "price": 550000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-2-tan-so-baofeng-bf-t51",
+    "name": "Máy bộ đàm 2 tần số Baofeng BF-T51",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-2-tan-so-baofeng-bf-t51/g01.jpg",
+    "price": 1050000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-2-tan-so-baofeng-bf-t57",
+    "name": "Máy bộ đàm 2 tần số Baofeng BF-T57",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-2-tan-so-baofeng-bf-t57/g01.jpg",
+    "price": 1150000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-baofeng-bf-uv8",
+    "name": "Máy bộ đàm Baofeng BF-UV8",
+    "categories": [
+      "bo-dam-baofeng"
+    ],
+    "brand": "Baofeng",
+    "image": "/assets/img/products/may-bo-dam-baofeng-bf-uv8/g01.jpg",
+    "price": 750000,
+    "old_price": null,
+    "attrs": [
+      "Baofeng"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-vtc-a66-analog",
+    "name": "Máy bộ đàm VTC A66 Analog",
+    "categories": [
+      "bo-dam-khac"
+    ],
+    "brand": "VTC",
+    "image": "/assets/img/products/may-bo-dam-vtc-a66-analog/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "VTC"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-ky-thuat-so-dmr-vtc-a66",
+    "name": "Bộ đàm kỹ thuật số DMR VTC A66",
+    "categories": [
+      "bo-dam-khac"
+    ],
+    "brand": "VTC",
+    "image": "/assets/img/products/bo-dam-ky-thuat-so-dmr-vtc-a66/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "VTC"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-visen-vs-x3-new",
+    "name": "Bộ đàm cầm tay Visen VS-X3 new",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-cam-tay-visen-vs-x3-new/g01.jpg",
+    "price": 690000,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-visen-vs-x7-new",
+    "name": "Bộ đàm cầm tay Visen VS-X7 new",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-cam-tay-visen-vs-x7-new/g01.jpg",
+    "price": 890000,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-visen-vs-x8",
+    "name": "Bộ đàm cầm tay Visen VS-X8",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-cam-tay-visen-vs-x8/g01.jpg",
+    "price": 990000,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-visen-vs-x6",
+    "name": "Bộ đàm cầm tay Visen VS-X6",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-cam-tay-visen-vs-x6/g01.jpg",
+    "price": 790000,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-mx300-vhf-marine-radio",
+    "name": "Bộ đàm cầm tay Oricom MX300 VHF Marine Radio",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-mx300-vhf-marine-radio/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-mx500-vhf-marine-radio",
+    "name": "Bộ đàm cầm tay Oricom MX500 VHF Marine Radio",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-mx500-vhf-marine-radio/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf2600-ipx7-orange",
+    "name": "Bộ đàm cầm tay Oricom UHF2600 IPX7 Orange",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf2600-ipx7-orange/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf768",
+    "name": "Bộ đàm cầm tay Oricom UHF768",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf768/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-pmr795",
+    "name": "Bộ đàm cầm tay Oricom PMR795",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-pmr795/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf2600-1-floating-ipx7",
+    "name": "Bộ đàm cầm tay Oricom UHF2600-1 Floating IPX7",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf2600-1-floating-ipx7/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-pmr1295",
+    "name": "Bộ đàm cầm tay Oricom PMR1295",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-pmr1295/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-pmr1310",
+    "name": "Bộ đàm cầm tay Oricom PMR1310",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-pmr1310/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf1400",
+    "name": "Bộ đàm cầm tay Oricom UHF1400",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf1400/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf2295",
+    "name": "Bộ đàm cầm tay Oricom UHF2295",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf2295/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf2400",
+    "name": "Bộ đàm cầm tay Oricom UHF2400",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf2400/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf2200",
+    "name": "Bộ đàm cầm tay Oricom UHF2200",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf2200/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-uhf5400bk-spk",
+    "name": "Bộ đàm cầm tay Oricom UHF5400BK-SPK",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-uhf5400bk-spk/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-ultra550-1c-camo-waterproof",
+    "name": "Bộ đàm cầm tay Oricom ULTRA550-1C Camo Waterproof",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-ultra550-1c-camo-waterproof/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-oricom-dtx600-waterproof-ip67",
+    "name": "Bộ đàm cầm tay Oricom DTX600 Waterproof IP67",
+    "categories": [
+      "bo-dam-oricom"
+    ],
+    "brand": "Oricom",
+    "image": "/assets/img/products/bo-dam-cam-tay-oricom-dtx600-waterproof-ip67/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Oricom"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-x5",
+    "name": "Bộ đàm Visen VS-X5",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-x5/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-x3",
+    "name": "Bộ đàm Visen VS-X3",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-x3/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-x7",
+    "name": "Bộ đàm Visen VS-X7",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-x7/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-x9",
+    "name": "Bộ đàm Visen VS-X9",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-x9/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-m810",
+    "name": "Bộ đàm Visen VS-M810",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-m810/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-visen-vs-x2",
+    "name": "Bộ đàm Visen VS-X2",
+    "categories": [
+      "bo-dam-visen"
+    ],
+    "brand": "Visen",
+    "image": "/assets/img/products/bo-dam-visen-vs-x2/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Visen"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-dung-sim-4g-glance-gc-ip38",
+    "name": "Bộ đàm dùng sim 4G Glance GC-IP38",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/bo-dam-dung-sim-4g-glance-gc-ip38/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-motoplus-m350-2",
+    "name": "Máy bộ đàm Motoplus M350-2",
+    "categories": [
+      "bo-dam-khac"
+    ],
+    "brand": "Motoplus",
+    "image": "/assets/img/products/may-bo-dam-motoplus-m350-2/g01.jpg",
+    "price": 850000,
+    "old_price": null,
+    "attrs": [
+      "Motoplus"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-motorola-clarigo-418",
+    "name": "Máy bộ đàm Motorola CLARIGO-418",
+    "categories": [
+      "bo-dam-motorola"
+    ],
+    "brand": "Motorola",
+    "image": "/assets/img/products/may-bo-dam-motorola-clarigo-418/g01.jpg",
+    "price": 950000,
+    "old_price": null,
+    "attrs": [
+      "Motorola"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-glance-g608",
+    "name": "Bộ đàm cầm tay Glance G608",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/bo-dam-cam-tay-glance-g608/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-glance-g609",
+    "name": "Bộ đàm cầm tay Glance G609",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/bo-dam-cam-tay-glance-g609/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-v600",
+    "name": "Máy bộ đàm Glance V600",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-v600/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-gc-1900-dung-2-dai-tan-so",
+    "name": "Máy bộ đàm Glance GC-1900 dùng 2 dải tần số",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-gc-1900-dung-2-dai-tan-so/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-gc-1300-dung-2-dai-tan-so",
+    "name": "Máy bộ đàm Glance GC-1300 dùng 2 dải tần số",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-gc-1300-dung-2-dai-tan-so/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-gc-1600-dung-2-dai-tan-so",
+    "name": "Máy bộ đàm Glance GC-1600 dùng 2 dải tần số",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-gc-1600-dung-2-dai-tan-so/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-v100",
+    "name": "Máy bộ đàm Glance V100",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-v100/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-v300",
+    "name": "Máy bộ đàm Glance V300",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-v300/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-v400",
+    "name": "Máy bộ đàm Glance V400",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-v400/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-v500",
+    "name": "Máy bộ đàm Glance V500",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-v500/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-gc-369",
+    "name": "Máy bộ đàm Glance GC-369",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-gc-369/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-glance-gc-56",
+    "name": "Máy bộ đàm Glance GC-56",
+    "categories": [
+      "bo-dam-glance"
+    ],
+    "brand": "Glance",
+    "image": "/assets/img/products/may-bo-dam-glance-gc-56/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Glance"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-101",
+    "name": "Máy bộ đàm Sunway HP-101",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-101/g01.jpg",
+    "price": 1380000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-103",
+    "name": "Máy bộ đàm Sunway HP-103",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-103/g01.jpg",
+    "price": 1500000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-102",
+    "name": "Máy bộ đàm Sunway HP-102",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-102/g01.jpg",
+    "price": 1400000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-105",
+    "name": "Máy bộ đàm Sunway HP-105",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-105/g01.jpg",
+    "price": 1350000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-cp-103",
+    "name": "Máy bộ đàm Sunway CP-103",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-cp-103/g01.jpg",
+    "price": 650000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-cp-105",
+    "name": "Máy bộ đàm Sunway CP-105",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-cp-105/g01.jpg",
+    "price": 550000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-cp-102",
+    "name": "Máy bộ đàm Sunway CP-102",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-cp-102/g01.jpg",
+    "price": 500000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-109",
+    "name": "Máy bộ đàm Sunway HP-109",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-109/g01.jpg",
+    "price": 1600000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-108",
+    "name": "Máy bộ đàm Sunway HP-108",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-108/g01.jpg",
+    "price": 1450000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-sunway-hp-106",
+    "name": "Máy bộ đàm Sunway HP-106",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-sunway-hp-106/g01.jpg",
+    "price": 1750000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-sunway-gp-900plus-pin-3500mah",
+    "name": "Bộ đàm Sunway GP 900Plus (Pin 3500mAh)",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/bo-dam-sunway-gp-900plus-pin-3500mah/g01.jpg",
+    "price": 550000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-cam-tay-sunway-gp180",
+    "name": "Máy bộ đàm cầm tay Sunway GP180",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-cam-tay-sunway-gp180/g01.jpg",
+    "price": 1600000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-sunway-gp-418",
+    "name": "Bộ đàm cầm tay Sunway GP 418",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/bo-dam-cam-tay-sunway-gp-418/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-cam-tay-sunway-gp160",
+    "name": "Máy bộ đàm cầm tay Sunway GP160",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-cam-tay-sunway-gp160/g01.jpg",
+    "price": 1530000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "may-bo-dam-chong-nuoc-sunway-gp-528-ip66",
+    "name": "Máy bộ đàm chống nước Sunway GP 528 IP66",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/may-bo-dam-chong-nuoc-sunway-gp-528-ip66/g01.jpg",
+    "price": 1450000,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-sunway-gp-518-vhf",
+    "name": "Bộ đàm cầm tay Sunway GP-518 VHF",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/bo-dam-cam-tay-sunway-gp-518-vhf/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-sunway-gp100",
+    "name": "Bộ đàm cầm tay Sunway GP100",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/bo-dam-cam-tay-sunway-gp100/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
+  },
+  {
+    "slug": "bo-dam-cam-tay-sunway-gp350",
+    "name": "Bộ đàm cầm tay Sunway GP350",
+    "categories": [
+      "bo-dam-sunway"
+    ],
+    "brand": "Sunway",
+    "image": "/assets/img/products/bo-dam-cam-tay-sunway-gp350/g01.jpg",
+    "price": null,
+    "old_price": null,
+    "attrs": [
+      "Sunway"
+    ],
+    "badge": "",
+    "stock": "Còn hàng",
+    "featured": 0,
+    "updated_at": "2026-12-02T10:30:00Z"
   }
 ]

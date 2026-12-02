@@ -1057,3 +1057,52 @@
   color: var(--color-brand-blue);
   text-decoration: none;
 }
+
+/* Social share (built by product-detail.js) */
+.pdp-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-body);
+}
+
+.pdp-share__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #5c6b7a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.pdp-share__btn:hover {
+  opacity: 0.85;
+}
+
+.pdp-share__btn--facebook { background: #1877f2; }
+.pdp-share__btn--zalo { background: #0068ff; }
+.pdp-share__btn--x { background: #000; }
+.pdp-share__btn--telegram { background: #229ed9; }
+
+.pdp-share__status {
+  color: var(--color-success);
+  font-weight: 700;
+}
+
+.pdp-share__copy {
+  position: fixed;
+  left: -9999px;
+}

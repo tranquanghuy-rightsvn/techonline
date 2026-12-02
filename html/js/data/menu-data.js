@@ -113,7 +113,30 @@ const menuData = [
           items: [
             { label: "Kiểm soát ra vào Dahua", href: "/cham-cong-kiem-soat-ra-vao-dahua/" },
             { label: "Kiểm soát ra vào KabeVision", href: "/cham-cong-kiem-soat-ra-vao-kabevision/" },
-            { label: "Kiểm soát ra vào Hikvision", href: "/cham-cong-kiem-soat-ra-vao-hikvision/" }
+            { label: "Kiểm soát ra vào Hikvision", href: "/cham-cong-kiem-soat-ra-vao-hikvision/" },
+            { label: "Máy chấm công", href: "/may-cham-cong/" }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    id: "bo-dam",
+    title: "Bộ đàm",
+    href: "/bo-dam/",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="12" height="14" rx="2"/><path d="M9 8V2"/><path d="M10 12h4"/><circle cx="12" cy="17" r="1.5"/></svg>`,
+    columns: [
+      [
+        {
+          title: "Bộ đàm",
+          items: [
+            { label: "Bộ đàm Baofeng", href: "/bo-dam-baofeng/" },
+            { label: "Bộ đàm Visen", href: "/bo-dam-visen/" },
+            { label: "Bộ đàm Oricom", href: "/bo-dam-oricom/" },
+            { label: "Bộ đàm Glance", href: "/bo-dam-glance/" },
+            { label: "Bộ đàm Sunway", href: "/bo-dam-sunway/" },
+            { label: "Bộ đàm Motorola", href: "/bo-dam-motorola/" },
+            { label: "Bộ đàm khác", href: "/bo-dam-khac/" }
           ]
         }
       ]

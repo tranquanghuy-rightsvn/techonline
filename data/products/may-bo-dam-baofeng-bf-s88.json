@@ -1,0 +1,103 @@
+{
+  "slug": "may-bo-dam-baofeng-bf-s88",
+  "name": "Máy bộ đàm Baofeng BF-S88",
+  "categories": [
+    "bo-dam-baofeng"
+  ],
+  "brand": "Baofeng",
+  "sku": "Baofeng BF-S88",
+  "warranty": "12 tháng",
+  "stock": "Còn hàng",
+  "price": 550000,
+  "old_price": null,
+  "vat": false,
+  "images": [
+    "/assets/img/products/may-bo-dam-baofeng-bf-s88/g01.jpg"
+  ],
+  "summary": [
+    "Dải tần số UHF: 420-450MHz",
+    "Công suất cao tần: < 5 Watt",
+    "Công suất âm thanh: 800mW",
+    "Độ nhạy thu: ＜0.20 µ V (12dB SINAD)",
+    "Kiểu điều chế: FM (F3E)"
+  ],
+  "offers": [],
+  "specs": [
+    [
+      "Mã sản phẩm",
+      "Baofeng BF-S88"
+    ],
+    [
+      "Thương hiệu",
+      "Baofeng"
+    ],
+    [
+      "Dải tần số UHF",
+      "420-450MHz"
+    ],
+    [
+      "Công suất cao tần",
+      "< 5 Watt"
+    ],
+    [
+      "Công suất âm thanh",
+      "800mW"
+    ],
+    [
+      "Độ nhạy thu",
+      "＜0.20 µ V (12dB SINAD)"
+    ],
+    [
+      "Kiểu điều chế",
+      "FM (F3E)"
+    ],
+    [
+      "Độ giãn kênh",
+      "<5KHz(W), <2.5KHz(N)"
+    ],
+    [
+      "Trở kháng anten",
+      "50 Ω"
+    ],
+    [
+      "Số kênh",
+      "16 kênh"
+    ],
+    [
+      "Điện áp pin",
+      "3.7 V"
+    ],
+    [
+      "Dung lượng",
+      "1500 mAh"
+    ],
+    [
+      "Thời gian sạc pin",
+      ">3 giờ"
+    ],
+    [
+      "Thời gian sử dụng pin khoảng",
+      "12 giờ ( 5-5-90)"
+    ],
+    [
+      "Kích thước",
+      "58(W)*99.5(H)*30.5(D)mm *excluding antenna"
+    ],
+    [
+      "Trọng lượng cả máy",
+      "170g"
+    ]
+  ],
+  "description_html": "<p>Máy bộ đàm Baofeng BF-S88 tại An Ninh Thái Nguyên. Liên hệ để được tư vấn mẫu phù hợp.</p>",
+  "attrs": [
+    "Baofeng"
+  ],
+  "badge": "",
+  "featured": 0,
+  "seo_description": "Máy bộ đàm Baofeng BF-S88 tại An Ninh Thái Nguyên. Liên hệ để được tư vấn mẫu phù hợp.",
+  "keywords": "",
+  "focus_keyword": "",
+  "breadcrumb": null,
+  "created_at": "2026-12-02T10:30:00Z",
+  "updated_at": "2026-12-02T10:30:00Z"
+}

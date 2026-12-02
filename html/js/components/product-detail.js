@@ -204,3 +204,87 @@ document.getElementById('js-consult-form')?.addEventListener('submit', (e) => e.
   });
   box.querySelectorAll('.contact-pick__option').forEach((a) => a.addEventListener('click', () => setTimeout(hide, 0)));
 })();
+
+// Social share: Facebook, Zalo, X, Telegram, copy link (+ the device share sheet when available).
+// Built here so every product page gets it without regenerating the HTML.
+(() => {
+  const meta = document.querySelector('.pdp__meta');
+  if (!meta) return;
+  const url = document.querySelector('link[rel="canonical"]')?.href || location.origin + location.pathname;
+  const title = document.querySelector('.pdp__title')?.textContent.trim() || document.title;
+  const u = encodeURIComponent(url);
+  const t = encodeURIComponent(title);
+  const canShare = typeof navigator.share === 'function';
+  const touch = matchMedia('(pointer: coarse)').matches;
+
+  const bar = document.createElement('div');
+  bar.className = 'pdp-share';
+  const label = document.createElement('span');
+  label.className = 'pdp-share__label';
+  label.textContent = 'Chia sẻ:';
+  const status = document.createElement('span');
+  status.className = 'pdp-share__status';
+  status.setAttribute('role', 'status');
+  bar.append(label);
+
+  const icon = (path) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">${path}</svg>`;
+  function add(key, name, html, href) {
+    const el = document.createElement(href ? 'a' : 'button');
+    if (href) {
+      el.href = href;
+      el.target = '_blank';
+      el.rel = 'noopener noreferrer nofollow';
+    } else {
+      el.type = 'button';
+    }
+    el.className = `pdp-share__btn pdp-share__btn--${key}`;
+    el.title = name;
+    el.setAttribute('aria-label', name);
+    el.innerHTML = html;
+    bar.append(el);
+    return el;
+  }
+
+  let timer;
+  function say(msg) {
+    status.textContent = msg;
+    clearTimeout(timer);
+    timer = setTimeout(() => { status.textContent = ''; }, 4000);
+  }
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(url);
+      return true;
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      ta.className = 'pdp-share__copy';
+      document.body.append(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      return ok;
+    }
+  }
+  const sheet = () => navigator.share({ title, url }).catch(() => {});
+
+  add('facebook', 'Chia sẻ lên Facebook', icon('<path d="M14 8.5V6.7c0-.8.5-1 .9-1H17V2.2L14 2c-3.1 0-4.2 2-4.2 4.3v2.2H7v3.8h2.8V22H14v-9.7h2.8l.5-3.8H14z"/>'), `https://www.facebook.com/sharer/sharer.php?u=${u}`);
+  // Zalo has no plain share URL: phones use the share sheet, desktops copy the link and open Zalo.
+  add('zalo', 'Chia sẻ qua Zalo', 'Zalo').addEventListener('click', async () => {
+    if (canShare && touch) { sheet(); return; }
+    const win = window.open('about:blank', '_blank');
+    if (win) win.opener = null;
+    say((await copy()) ? 'Đã sao chép link, dán vào Zalo để gửi' : 'Hãy sao chép link trên thanh địa chỉ để gửi');
+    if (win) win.location.href = 'https://chat.zalo.me/';
+  });
+  add('x', 'Chia sẻ lên X', icon('<path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.2L4.700 21H1.500l7.500-8.500L1.100 3h6.600l4.500 5.700L17.500 3zm-1.100 16.100h1.800L6.700 4.800H4.800l11.600 14.300z"/>'), `https://twitter.com/intent/tweet?url=${u}&text=${t}`);
+  add('telegram', 'Chia sẻ qua Telegram', icon('<path d="M21.900 4.300 18.700 19.600c-.2 1-.9 1.300-1.700.8l-4.900-3.600-2.400 2.300c-.3.300-.5.500-1 .5l.4-5 9.100-8.200c.4-.4-.1-.6-.6-.2L6.300 13.300l-4.800-1.500c-1-.3-1.100-1 .2-1.500l18.800-7.300c.9-.3 1.700.2 1.400 1.300z"/>'), `https://t.me/share/url?url=${u}&text=${t}`);
+  add('copy', 'Sao chép link', icon('<path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/>')).addEventListener('click', async () => {
+    say((await copy()) ? 'Đã sao chép link' : 'Không sao chép được link');
+  });
+  if (canShare) {
+    add('more', 'Chia sẻ qua ứng dụng khác', icon('<path d="M18 16a3 3 0 0 0-2 .8l-7.100-4.100a3 3 0 0 0 0-1.400L16 7.200A3 3 0 1 0 15 5l.1.700L8 9.800a3 3 0 1 0 0 4.400l7.100 4.100A3 3 0 1 0 18 16z"/>')).addEventListener('click', sheet);
+  }
+  bar.append(status);
+  meta.after(bar);
+})();

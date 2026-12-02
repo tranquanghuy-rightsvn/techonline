@@ -1,0 +1,43 @@
+{
+  "slug": "may-bo-dam-sunway-cp-102",
+  "name": "Máy bộ đàm Sunway CP-102",
+  "categories": [
+    "bo-dam-sunway"
+  ],
+  "brand": "Sunway",
+  "sku": "SUNWAY CP-102",
+  "warranty": "24 tháng",
+  "stock": "Còn hàng",
+  "price": 500000,
+  "old_price": null,
+  "vat": false,
+  "images": [
+    "/assets/img/products/may-bo-dam-sunway-cp-102/g01.jpg"
+  ],
+  "summary": [
+    "Thương hiệu: Sunway"
+  ],
+  "offers": [],
+  "specs": [
+    [
+      "Mã sản phẩm",
+      "SUNWAY CP-102"
+    ],
+    [
+      "Thương hiệu",
+      "Sunway"
+    ]
+  ],
+  "description_html": "<p>Máy bộ đàm Sunway CP-102 tại An Ninh Thái Nguyên. Liên hệ để được tư vấn mẫu phù hợp.</p>",
+  "attrs": [
+    "Sunway"
+  ],
+  "badge": "",
+  "featured": 0,
+  "seo_description": "Máy bộ đàm Sunway CP-102 tại An Ninh Thái Nguyên. Liên hệ để được tư vấn mẫu phù hợp.",
+  "keywords": "",
+  "focus_keyword": "",
+  "breadcrumb": null,
+  "created_at": "2026-12-02T10:30:00Z",
+  "updated_at": "2026-12-02T10:30:00Z"
+}

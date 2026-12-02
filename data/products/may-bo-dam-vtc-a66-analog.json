@@ -1,0 +1,111 @@
+{
+  "slug": "may-bo-dam-vtc-a66-analog",
+  "name": "Máy bộ đàm VTC A66 Analog",
+  "categories": [
+    "bo-dam-khac"
+  ],
+  "brand": "VTC",
+  "sku": "A66 Analog",
+  "warranty": "12 tháng",
+  "stock": "Còn hàng",
+  "price": null,
+  "old_price": null,
+  "vat": false,
+  "images": [
+    "/assets/img/products/may-bo-dam-vtc-a66-analog/g01.jpg"
+  ],
+  "summary": [
+    "Dải tần số: 400-470 mhz",
+    "Số kênh: 16",
+    "Điện áp hoạt động: 4.2 Vdc",
+    "Công suất âm thanh: 500mW",
+    "Khoảng cách kênh: 25kHz/12.5kHz"
+  ],
+  "offers": [],
+  "specs": [
+    [
+      "Mã sản phẩm",
+      "A66 Analog"
+    ],
+    [
+      "Thương hiệu",
+      "VTC"
+    ],
+    [
+      "Dải tần số",
+      "400-470 mhz"
+    ],
+    [
+      "Số kênh",
+      "16"
+    ],
+    [
+      "Điện áp hoạt động",
+      "4.2 Vdc"
+    ],
+    [
+      "Công suất âm thanh",
+      "500mW"
+    ],
+    [
+      "Khoảng cách kênh",
+      "25kHz/12.5kHz"
+    ],
+    [
+      "Nhiệt độ hoạt động",
+      "-20℃~ +60℃"
+    ],
+    [
+      "Pin",
+      "2000mAh Li-ion"
+    ],
+    [
+      "Thời gian sử dụng Pin",
+      "10 – 12 giờ"
+    ],
+    [
+      "Trọng lượng",
+      "180g"
+    ],
+    [
+      "Kích thước (có pin và anten)",
+      "115×57×38(mm)"
+    ],
+    [
+      "Công suất RF đầu ra",
+      "5W/1W"
+    ],
+    [
+      "Điều chế tần số",
+      "16KφF3E"
+    ],
+    [
+      "Trở kháng anten",
+      "50Ω"
+    ],
+    [
+      "Giới hạn điều chế",
+      "±2.5KHz@12.5KHz, ±5KHz@25KHz"
+    ],
+    [
+      "Bức xạ phát xạ giả",
+      "-36dBm < 1GHz ; -30dBm > 1GHz"
+    ],
+    [
+      "Nhiễu FM",
+      "40/35"
+    ]
+  ],
+  "description_html": "<p>Máy bộ đàm VTC A66 Analog tại An Ninh Thái Nguyên. Liên hệ để được báo giá và tư vấn mẫu phù hợp.</p>",
+  "attrs": [
+    "VTC"
+  ],
+  "badge": "",
+  "featured": 0,
+  "seo_description": "Máy bộ đàm VTC A66 Analog tại An Ninh Thái Nguyên. Liên hệ để được báo giá và tư vấn mẫu phù hợp.",
+  "keywords": "",
+  "focus_keyword": "",
+  "breadcrumb": null,
+  "created_at": "2026-12-02T10:30:00Z",
+  "updated_at": "2026-12-02T10:30:00Z"
+}

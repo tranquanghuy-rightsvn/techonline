@@ -22649,6 +22649,662 @@ const SEARCH_INDEX = [
 "discount": ""
 },
 {
+"name": "Máy chấm công vân tay và thẻ Ronald Jack RJ3310/RJ3315 Wifi",
+"href": "/may-cham-cong-van-tay-va-the-ronald-jack-rj3310-rj3315-wifi/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-ronald-jack-rj3310-rj3315-wifi/g01.jpg",
+"price": "2.450.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công và kiểm soát cửa khuôn mặt, vân tay, thẻ SSF1533",
+"href": "/may-cham-cong-va-kiem-soat-cua-khuon-mat-van-tay-the-ssf1533/",
+"image": "assets/img/products/may-cham-cong-va-kiem-soat-cua-khuon-mat-van-tay-the-ssf1533/g01.jpg",
+"price": "4.860.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công Ronald Jack S30",
+"href": "/may-cham-cong-ronald-jack-s30/",
+"image": "assets/img/products/may-cham-cong-ronald-jack-s30/g01.jpg",
+"price": "3.650.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công khuôn mặt, vân tay, thẻ từ Ronald Jack MB900",
+"href": "/may-cham-cong-khuon-mat-van-tay-the-tu-ronald-jack-mb900/",
+"image": "assets/img/products/may-cham-cong-khuon-mat-van-tay-the-tu-ronald-jack-mb900/g01.jpg",
+"price": "3.650.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công khuôn mặt Ronald Jack MB800-VL",
+"href": "/may-cham-cong-khuon-mat-ronald-jack-mb800-vl/",
+"image": "assets/img/products/may-cham-cong-khuon-mat-ronald-jack-mb800-vl/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Thiết bị kiểm soát ra vào bằng khuôn mặt ZKTeco SpeedFace",
+"href": "/thiet-bi-kiem-soat-ra-vao-bang-khuon-mat-zkteco-speedface/",
+"image": "assets/img/products/thiet-bi-kiem-soat-ra-vao-bang-khuon-mat-zkteco-speedface/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ ZKTeco UA400",
+"href": "/may-cham-cong-van-tay-va-the-zkteco-ua400/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-zkteco-ua400/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ ZKTeco UA300",
+"href": "/may-cham-cong-van-tay-va-the-zkteco-ua300/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-zkteco-ua300/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay ZKTeco WL10 - Lấy dữ liệu qua Wifi",
+"href": "/may-cham-cong-van-tay-zkteco-wl10-lay-du-lieu-qua-wifi/",
+"image": "assets/img/products/may-cham-cong-van-tay-zkteco-wl10-lay-du-lieu-qua-wifi/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ từ Ronald Jack 4000TID-C",
+"href": "/may-cham-cong-van-tay-va-the-tu-ronald-jack-4000tid-c/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-4000tid-c/g01.jpg",
+"price": "3.250.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ Ronald Jack X628C-ID",
+"href": "/may-cham-cong-van-tay-va-the-ronald-jack-x628c-id/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-ronald-jack-x628c-id/g01.jpg",
+"price": "2.650.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công và kiểm soát cửa ra vào Ronald Jack SF200",
+"href": "/may-cham-cong-va-kiem-soat-cua-ra-vao-ronald-jack-sf200/",
+"image": "assets/img/products/may-cham-cong-va-kiem-soat-cua-ra-vao-ronald-jack-sf200/g01.jpg",
+"price": "2.550.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ từ Ronald Jack RJ1200 – Có pin lưu điện đến 8H",
+"href": "/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj1200-co-pin-luu-dien-den-8h/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj1200-co-pin-luu-dien-den-8h/g01.jpg",
+"price": "3.350.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công vân tay và thẻ từ Ronald Jack RJ2400",
+"href": "/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj2400/",
+"image": "assets/img/products/may-cham-cong-van-tay-va-the-tu-ronald-jack-rj2400/g01.jpg",
+"price": "2.200.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy chấm công khuôn mặt Ronald Jack MB500",
+"href": "/may-cham-cong-khuon-mat-ronald-jack-mb500/",
+"image": "assets/img/products/may-cham-cong-khuon-mat-ronald-jack-mb500/g01.jpg",
+"price": "5.200.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Baofeng BF-V3",
+"href": "/may-bo-dam-baofeng-bf-v3/",
+"image": "assets/img/products/may-bo-dam-baofeng-bf-v3/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Baofeng BF-528U",
+"href": "/may-bo-dam-baofeng-bf-528u/",
+"image": "assets/img/products/may-bo-dam-baofeng-bf-528u/g01.jpg",
+"price": "650.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Baofeng BF-666S",
+"href": "/may-bo-dam-baofeng-bf-666s/",
+"image": "assets/img/products/may-bo-dam-baofeng-bf-666s/g01.jpg",
+"price": "350.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Baofeng BF-S88",
+"href": "/may-bo-dam-baofeng-bf-s88/",
+"image": "assets/img/products/may-bo-dam-baofeng-bf-s88/g01.jpg",
+"price": "550.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm 2 tần số Baofeng BF-T51",
+"href": "/may-bo-dam-2-tan-so-baofeng-bf-t51/",
+"image": "assets/img/products/may-bo-dam-2-tan-so-baofeng-bf-t51/g01.jpg",
+"price": "1.050.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm 2 tần số Baofeng BF-T57",
+"href": "/may-bo-dam-2-tan-so-baofeng-bf-t57/",
+"image": "assets/img/products/may-bo-dam-2-tan-so-baofeng-bf-t57/g01.jpg",
+"price": "1.150.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Baofeng BF-UV8",
+"href": "/may-bo-dam-baofeng-bf-uv8/",
+"image": "assets/img/products/may-bo-dam-baofeng-bf-uv8/g01.jpg",
+"price": "750.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm VTC A66 Analog",
+"href": "/may-bo-dam-vtc-a66-analog/",
+"image": "assets/img/products/may-bo-dam-vtc-a66-analog/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm kỹ thuật số DMR VTC A66",
+"href": "/bo-dam-ky-thuat-so-dmr-vtc-a66/",
+"image": "assets/img/products/bo-dam-ky-thuat-so-dmr-vtc-a66/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Visen VS-X3 new",
+"href": "/bo-dam-cam-tay-visen-vs-x3-new/",
+"image": "assets/img/products/bo-dam-cam-tay-visen-vs-x3-new/g01.jpg",
+"price": "690.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Visen VS-X7 new",
+"href": "/bo-dam-cam-tay-visen-vs-x7-new/",
+"image": "assets/img/products/bo-dam-cam-tay-visen-vs-x7-new/g01.jpg",
+"price": "890.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Visen VS-X8",
+"href": "/bo-dam-cam-tay-visen-vs-x8/",
+"image": "assets/img/products/bo-dam-cam-tay-visen-vs-x8/g01.jpg",
+"price": "990.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Visen VS-X6",
+"href": "/bo-dam-cam-tay-visen-vs-x6/",
+"image": "assets/img/products/bo-dam-cam-tay-visen-vs-x6/g01.jpg",
+"price": "790.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom MX300 VHF Marine Radio",
+"href": "/bo-dam-cam-tay-oricom-mx300-vhf-marine-radio/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-mx300-vhf-marine-radio/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom MX500 VHF Marine Radio",
+"href": "/bo-dam-cam-tay-oricom-mx500-vhf-marine-radio/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-mx500-vhf-marine-radio/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF2600 IPX7 Orange",
+"href": "/bo-dam-cam-tay-oricom-uhf2600-ipx7-orange/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf2600-ipx7-orange/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF768",
+"href": "/bo-dam-cam-tay-oricom-uhf768/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf768/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom PMR795",
+"href": "/bo-dam-cam-tay-oricom-pmr795/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-pmr795/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF2600-1 Floating IPX7",
+"href": "/bo-dam-cam-tay-oricom-uhf2600-1-floating-ipx7/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf2600-1-floating-ipx7/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom PMR1295",
+"href": "/bo-dam-cam-tay-oricom-pmr1295/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-pmr1295/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom PMR1310",
+"href": "/bo-dam-cam-tay-oricom-pmr1310/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-pmr1310/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF1400",
+"href": "/bo-dam-cam-tay-oricom-uhf1400/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf1400/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF2295",
+"href": "/bo-dam-cam-tay-oricom-uhf2295/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf2295/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF2400",
+"href": "/bo-dam-cam-tay-oricom-uhf2400/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf2400/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF2200",
+"href": "/bo-dam-cam-tay-oricom-uhf2200/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf2200/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom UHF5400BK-SPK",
+"href": "/bo-dam-cam-tay-oricom-uhf5400bk-spk/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-uhf5400bk-spk/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom ULTRA550-1C Camo Waterproof",
+"href": "/bo-dam-cam-tay-oricom-ultra550-1c-camo-waterproof/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-ultra550-1c-camo-waterproof/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Oricom DTX600 Waterproof IP67",
+"href": "/bo-dam-cam-tay-oricom-dtx600-waterproof-ip67/",
+"image": "assets/img/products/bo-dam-cam-tay-oricom-dtx600-waterproof-ip67/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-X5",
+"href": "/bo-dam-visen-vs-x5/",
+"image": "assets/img/products/bo-dam-visen-vs-x5/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-X3",
+"href": "/bo-dam-visen-vs-x3/",
+"image": "assets/img/products/bo-dam-visen-vs-x3/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-X7",
+"href": "/bo-dam-visen-vs-x7/",
+"image": "assets/img/products/bo-dam-visen-vs-x7/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-X9",
+"href": "/bo-dam-visen-vs-x9/",
+"image": "assets/img/products/bo-dam-visen-vs-x9/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-M810",
+"href": "/bo-dam-visen-vs-m810/",
+"image": "assets/img/products/bo-dam-visen-vs-m810/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Visen VS-X2",
+"href": "/bo-dam-visen-vs-x2/",
+"image": "assets/img/products/bo-dam-visen-vs-x2/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm dùng sim 4G Glance GC-IP38",
+"href": "/bo-dam-dung-sim-4g-glance-gc-ip38/",
+"image": "assets/img/products/bo-dam-dung-sim-4g-glance-gc-ip38/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Motoplus M350-2",
+"href": "/may-bo-dam-motoplus-m350-2/",
+"image": "assets/img/products/may-bo-dam-motoplus-m350-2/g01.jpg",
+"price": "850.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Motorola CLARIGO-418",
+"href": "/may-bo-dam-motorola-clarigo-418/",
+"image": "assets/img/products/may-bo-dam-motorola-clarigo-418/g01.jpg",
+"price": "950.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Glance G608",
+"href": "/bo-dam-cam-tay-glance-g608/",
+"image": "assets/img/products/bo-dam-cam-tay-glance-g608/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Glance G609",
+"href": "/bo-dam-cam-tay-glance-g609/",
+"image": "assets/img/products/bo-dam-cam-tay-glance-g609/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance V600",
+"href": "/may-bo-dam-glance-v600/",
+"image": "assets/img/products/may-bo-dam-glance-v600/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance GC-1900 dùng 2 dải tần số",
+"href": "/may-bo-dam-glance-gc-1900-dung-2-dai-tan-so/",
+"image": "assets/img/products/may-bo-dam-glance-gc-1900-dung-2-dai-tan-so/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance GC-1300 dùng 2 dải tần số",
+"href": "/may-bo-dam-glance-gc-1300-dung-2-dai-tan-so/",
+"image": "assets/img/products/may-bo-dam-glance-gc-1300-dung-2-dai-tan-so/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance GC-1600 dùng 2 dải tần số",
+"href": "/may-bo-dam-glance-gc-1600-dung-2-dai-tan-so/",
+"image": "assets/img/products/may-bo-dam-glance-gc-1600-dung-2-dai-tan-so/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance V100",
+"href": "/may-bo-dam-glance-v100/",
+"image": "assets/img/products/may-bo-dam-glance-v100/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance V300",
+"href": "/may-bo-dam-glance-v300/",
+"image": "assets/img/products/may-bo-dam-glance-v300/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance V400",
+"href": "/may-bo-dam-glance-v400/",
+"image": "assets/img/products/may-bo-dam-glance-v400/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance V500",
+"href": "/may-bo-dam-glance-v500/",
+"image": "assets/img/products/may-bo-dam-glance-v500/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance GC-369",
+"href": "/may-bo-dam-glance-gc-369/",
+"image": "assets/img/products/may-bo-dam-glance-gc-369/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Glance GC-56",
+"href": "/may-bo-dam-glance-gc-56/",
+"image": "assets/img/products/may-bo-dam-glance-gc-56/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-101",
+"href": "/may-bo-dam-sunway-hp-101/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-101/g01.jpg",
+"price": "1.380.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-103",
+"href": "/may-bo-dam-sunway-hp-103/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-103/g01.jpg",
+"price": "1.500.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-102",
+"href": "/may-bo-dam-sunway-hp-102/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-102/g01.jpg",
+"price": "1.400.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-105",
+"href": "/may-bo-dam-sunway-hp-105/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-105/g01.jpg",
+"price": "1.350.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway CP-103",
+"href": "/may-bo-dam-sunway-cp-103/",
+"image": "assets/img/products/may-bo-dam-sunway-cp-103/g01.jpg",
+"price": "650.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway CP-105",
+"href": "/may-bo-dam-sunway-cp-105/",
+"image": "assets/img/products/may-bo-dam-sunway-cp-105/g01.jpg",
+"price": "550.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway CP-102",
+"href": "/may-bo-dam-sunway-cp-102/",
+"image": "assets/img/products/may-bo-dam-sunway-cp-102/g01.jpg",
+"price": "500.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-109",
+"href": "/may-bo-dam-sunway-hp-109/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-109/g01.jpg",
+"price": "1.600.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-108",
+"href": "/may-bo-dam-sunway-hp-108/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-108/g01.jpg",
+"price": "1.450.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm Sunway HP-106",
+"href": "/may-bo-dam-sunway-hp-106/",
+"image": "assets/img/products/may-bo-dam-sunway-hp-106/g01.jpg",
+"price": "1.750.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm Sunway GP 900Plus (Pin 3500mAh)",
+"href": "/bo-dam-sunway-gp-900plus-pin-3500mah/",
+"image": "assets/img/products/bo-dam-sunway-gp-900plus-pin-3500mah/g01.jpg",
+"price": "550.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm cầm tay Sunway GP180",
+"href": "/may-bo-dam-cam-tay-sunway-gp180/",
+"image": "assets/img/products/may-bo-dam-cam-tay-sunway-gp180/g01.jpg",
+"price": "1.600.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Sunway GP 418",
+"href": "/bo-dam-cam-tay-sunway-gp-418/",
+"image": "assets/img/products/bo-dam-cam-tay-sunway-gp-418/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm cầm tay Sunway GP160",
+"href": "/may-bo-dam-cam-tay-sunway-gp160/",
+"image": "assets/img/products/may-bo-dam-cam-tay-sunway-gp160/g01.jpg",
+"price": "1.530.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Máy bộ đàm chống nước Sunway GP 528 IP66",
+"href": "/may-bo-dam-chong-nuoc-sunway-gp-528-ip66/",
+"image": "assets/img/products/may-bo-dam-chong-nuoc-sunway-gp-528-ip66/g01.jpg",
+"price": "1.450.000 đ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Sunway GP-518 VHF",
+"href": "/bo-dam-cam-tay-sunway-gp-518-vhf/",
+"image": "assets/img/products/bo-dam-cam-tay-sunway-gp-518-vhf/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Sunway GP100",
+"href": "/bo-dam-cam-tay-sunway-gp100/",
+"image": "assets/img/products/bo-dam-cam-tay-sunway-gp100/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
+"name": "Bộ đàm cầm tay Sunway GP350",
+"href": "/bo-dam-cam-tay-sunway-gp350/",
+"image": "assets/img/products/bo-dam-cam-tay-sunway-gp350/g01.jpg",
+"price": "Liên hệ",
+"oldPrice": "",
+"discount": ""
+},
+{
 "type": "post",
 "name": "GIẢI PHÁP GIÁM SÁT VÀ NHẬN DIỆN BIỂN SỐ AI TOÀN DIỆN",
 "href": "/giai-phap-giam-sat-va-nhan-dien-bien-so-ai-toan-dien/",
