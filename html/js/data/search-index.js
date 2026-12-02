@@ -22650,6 +22650,13 @@ const SEARCH_INDEX = [
 },
 {
 "type": "post",
+"name": "GIẢI PHÁP GIÁM SÁT VÀ NHẬN DIỆN BIỂN SỐ AI TOÀN DIỆN",
+"href": "/giai-phap-giam-sat-va-nhan-dien-bien-so-ai-toan-dien/",
+"image": "assets/img/posts/giai-phap-giam-sat-va-nhan-dien-bien-so-ai-toan-dien/cover.jpg",
+"date": "2026-12-02"
+},
+{
+"type": "post",
 "name": "Vì sao nên nâng cấp camera Analog sang IP?",
 "href": "/vi-sao-nen-nang-cap-camera-analog-sang-ip/",
 "image": "assets/img/posts/vi-sao-nen-nang-cap-camera-analog-sang-ip/cover.jpg",
