@@ -23306,6 +23306,13 @@ const SEARCH_INDEX = [
 },
 {
 "type": "post",
+"name": "Thái Nguyên: Chủ trương lắp đặt camera AI kiểm soát ra vào tại các khu công nghiệp",
+"href": "/thai-nguyen-chu-truong-lap-dat-camera-ai-kiem-soat-ra-vao-tai-cac-khu-cong-nghiep/",
+"image": "assets/img/posts/thai-nguyen-chu-truong-lap-dat-camera-ai-kiem-soat-ra-vao-tai-cac-khu-cong-nghiep/cover.jpg",
+"date": "2026-12-15"
+},
+{
+"type": "post",
 "name": "GIẢI PHÁP GIÁM SÁT VÀ NHẬN DIỆN BIỂN SỐ AI TOÀN DIỆN",
 "href": "/giai-phap-giam-sat-va-nhan-dien-bien-so-ai-toan-dien/",
 "image": "assets/img/posts/giai-phap-giam-sat-va-nhan-dien-bien-so-ai-toan-dien/cover.jpg",
