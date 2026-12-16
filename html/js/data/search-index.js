@@ -23306,6 +23306,13 @@ const SEARCH_INDEX = [
 },
 {
 "type": "post",
+"name": "Camera Chính Hãng: Lớp Lá Chắn Thầm Lặng Cho An Toàn Gia Đình Và Dữ Liệu Số",
+"href": "/camera-chinh-hang-lop-la-chan-tham-lang-cho-an-toan-gia-dinh-va-du-lieu-so/",
+"image": "assets/img/posts/camera-chinh-hang-lop-la-chan-tham-lang-cho-an-toan-gia-dinh-va-du-lieu-so/cover.jpg",
+"date": "2026-12-16"
+},
+{
+"type": "post",
 "name": "Thái Nguyên: Chủ trương lắp đặt camera AI kiểm soát ra vào tại các khu công nghiệp",
 "href": "/thai-nguyen-chu-truong-lap-dat-camera-ai-kiem-soat-ra-vao-tai-cac-khu-cong-nghiep/",
 "image": "assets/img/posts/thai-nguyen-chu-truong-lap-dat-camera-ai-kiem-soat-ra-vao-tai-cac-khu-cong-nghiep/cover.jpg",
